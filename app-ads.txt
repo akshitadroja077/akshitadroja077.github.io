@@ -248,3 +248,6 @@ smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
 
 # AdMob
 google.com, pub-3626856085634515, DIRECT, f08c47fec0942fa0
+
+# facebook
+facebook.com, 1514735654057669, DIRECT, c3e20eee3f780d68
